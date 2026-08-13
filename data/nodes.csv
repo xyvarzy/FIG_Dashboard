@@ -1,5 +1,5 @@
 node_id,site_name,region,lat,lon,curah_hujan_mm_jam,ambang_bahaya_mm_jam,golden_hour_menit,status_risiko,estimasi_aset_terancam_rp_m,last_updated,prediksi_status,prediksi_waktu,prediksi_confidence
-FIG-MRW-001,Smelter Nikel Morowali Utara,Morowali,-2.0167,121.6167,78,60,32,Tinggi,450,2026-08-07 06:00,Tinggi,09:00,91
-FIG-MRW-002,Tambang Nikel Bahodopi,Morowali,-2.5833,121.7167,45,60,165,Sedang,280,2026-08-07 06:00,Tinggi,09:00,82
-FIG-HLM-001,Smelter Halmahera Timur,Halmahera,0.9333,128.2833,52,55,58,Sedang,610,2026-08-07 06:00,Sedang,09:00,76
-FIG-HLM-002,Tambang Nikel Weda Bay,Halmahera,0.3167,127.8667,25,55,240,Rendah,390,2026-08-07 06:00,Sedang,09:00,68
+FIG-MRW-001,Smelter Nikel Morowali Utara,Morowali,-2.0167,121.6167,78,60,32,Tinggi,15,2026-08-07 06:00,Tinggi,09:00,91
+FIG-MRW-002,Tambang Nikel Bahodopi,Morowali,-2.5833,121.7167,45,60,165,Sedang,11,2026-08-07 06:00,Tinggi,09:00,82
+FIG-HLM-001,Smelter Halmahera Timur,Halmahera,0.9333,128.2833,52,55,58,Sedang,12,2026-08-07 06:00,Sedang,09:00,76
+FIG-HLM-002,Tambang Nikel Weda Bay,Halmahera,0.3167,127.8667,25,55,240,Rendah,10,2026-08-07 06:00,Sedang,09:00,68
