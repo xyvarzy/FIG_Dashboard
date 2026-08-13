@@ -149,7 +149,7 @@ with right:
             c1, c2, c3 = st.columns(3)
             c1.markdown(f'<div class="metric danger"><div class="label">GOLDEN HOUR TERSISA</div><div class="value">{node["golden_hour_menit"]} menit</div><div class="caption">Waktu respons efektif sebelum dampak meluas</div></div>', unsafe_allow_html=True)
             c2.markdown(f'<div class="metric rain"><div class="label">CURAH HUJAN SAAT INI</div><div class="value">{node["curah_hujan_mm_jam"]} mm/jam</div><div class="caption">Ambang peringatan: {threshold} mm/jam</div></div>', unsafe_allow_html=True)
-            c3.markdown(f'<div class="metric asset"><div class="label">ASET TERANCAM</div><div class="value">Rp {node["estimasi_aset_terancam_rp_m"]} M</div><div class="caption">Estimasi nilai aset pada zona terdampak</div></div>', unsafe_allow_html=True)
+            c3.markdown(f'<div class="metric asset"><div class="label">ASET TERANCAM</div><div class="value">Rp {node["estimasi_aset_terancam_rp_m"]} Miliar</div><div class="caption">Estimasi nilai aset pada zona terdampak</div></div>', unsafe_allow_html=True)
         with st.container(key="area-prediction", gap="small"):
             prediction_color = risk_colors.get(node["prediksi_status"], "#637381")
             prediction_phrase = "tetap berada pada" if node["prediksi_status"] == node["status_risiko"] else "naik ke"
